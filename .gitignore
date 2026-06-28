@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# User data (never commit)
+cookies.json
+config.json
+last_seat.json
+*.log
+
+# Captcha debug images
+captcha_*.png
+
+# EXE build output
+*.exe
